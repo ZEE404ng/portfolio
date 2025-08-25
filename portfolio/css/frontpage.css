@@ -1,0 +1,30 @@
+body{
+    background-color: rgb(7, 8, 27);
+    color: white;
+}
+
+.Begin{
+    background-color: rgb(106, 106, 228);
+    margin-right: 20em;
+    margin-left: 1em;
+    border-radius: 0em;
+    text-align: center;
+}
+
+.sec1{
+    background-color: rgb(15, 15, 59);
+    border-radius: 2em;
+    padding-top: .1em;
+    margin: 2em 20em 2em auto;
+}
+
+.first{
+    background-color: rgb(15, 15, 59);
+    border-radius: 2em;
+    margin-top: 2em;
+    margin-right: 20em;
+}
+
+    
+    
+
